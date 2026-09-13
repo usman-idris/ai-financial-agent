@@ -1,0 +1,8 @@
+{
+  "change_type": "amount_change",
+  "category": "salary",
+  "new_amount": 42750000,
+  "currency": "IDR",
+  "effective_date": "2025-08-15",
+  "notes": "Monthly salary at Cobalt Systems increased to IDR 42,750,000 effective August 15, 2025."
+}
